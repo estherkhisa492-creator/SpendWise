@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SpendWise | Smart Budget Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SpendWise</h1>
+        <p>Track your spending. Manage your money wisely.</p>
+    </header>
+
+    <main class="container">
+        <section class="welcome">
+            <h2>Welcome to SpendWise!</h2>
+            <p>Your simple personal budgeting assistant.</p>
+            <button onclick="startBudget()">Start Budget Tracking</button>
+        </section>
+
+        <section class="dashboard">
+            <div class="card">
+                <h3>Monthly Budget</h3>
+                <p id="budget">KES 0.00</p>
+            </div>
+
+            <div class="card">
+                <h3>Total Expenses</h3>
+                <p id="expenses">KES 0.00</p>
+            </div>
+
+            <div class="card">
+                <h3>Remaining Balance</h3>
+                <p id="balance">KES 0.00</p>
+            </div>
+        </section>
+
+        <section class="instructions">
+            <h2>How It Works</h2>
+            <p>
+                Click the button above to enter your monthly budget
+                and expenses. SpendWise will calculate your remaining
+                balance automatically.
+            </p>
+            <p>Open your browser's developer console to view the results.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 SpendWise. Budget smarter, live better.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
